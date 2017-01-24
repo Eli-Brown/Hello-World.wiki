@@ -48,7 +48,8 @@ collaborate (see also: git help workflows)
 'git help -a' and 'git help -g' list available subcommands and some
 concept guides. See 'git help <command>' or 'git help <concept>'
 to read about a specific subcommand or concept.
-CHANGE THE LOCATION AS NEEDED 
+
+`CHANGE THE LOCATION AS NEEDED` 
 nicole [1:35 PM] 
 `git config --system http.sslcainfo "C:\Program Files (x86)\git\bin\curl-ca-bundle.crt"`
 
